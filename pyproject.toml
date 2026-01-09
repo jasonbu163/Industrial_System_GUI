@@ -1,7 +1,7 @@
 [project]
-name = "wcs-demo"
+name = "is-gui"
 version = "0.1.0"
-description = "Add your description here"
+description = "A modern industrial control system console built with PySide6 and Python. This application provides a comprehensive monitoring and management interface for industrial automation systems."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
