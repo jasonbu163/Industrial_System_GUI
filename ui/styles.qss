@@ -1,0 +1,28 @@
+/* 主窗口样式 */
+QMainWindow {
+    background-color: #f0f0f0;
+}
+
+/* 侧边栏样式 */
+QWidget#sidebar {
+    background-color: #2b2b2b;
+}
+
+/* 工具按钮样式 */
+QToolButton {
+    background-color: #3b3b3b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-align: left;
+    padding: 8px;
+    margin: 1px;
+}
+
+QToolButton:checked {
+    background-color: #3daee9;
+}
+
+QToolButton:hover {
+    background-color: #4b4b4b;
+}
